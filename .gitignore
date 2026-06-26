@@ -1,0 +1,142 @@
+# ==========================================
+# 1. Next.js (Frontend) Git Ignore Rules
+# ==========================================
+
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Next.js build and outputs
+.next/
+out/
+build/
+dist/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local environment variables (KHÔNG commit các key nhạy cảm)
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# Vercel deployment
+.vercel
+
+# TypeScript cache
+*.tsbuildinfo
+next-env.d.ts
+
+
+# ==========================================
+# 2. FastAPI / Python (Backend) Git Ignore Rules
+# ==========================================
+
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Environments & Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing, Coverage & Type checking
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Package managers (Bỏ comment nếu không muốn theo dõi lock files)
+# Pipfile.lock
+# poetry.lock
+
+# Jupyter Notebook (Nếu có dùng để test model)
+.ipynb_checkpoints
+
+
+# ==========================================
+# 3. AI / Machine Learning (Models, Weights & Datasets)
+# ==========================================
+
+# Large Model Weights & Formats (KHÔNG commit lên Git vì dung lượng lớn)
+*.bin
+*.pt
+*.pth
+*.pkl
+*.onnx
+*.ckpt
+*.h5
+*.pb
+*.tflite
+*.safetensors
+*.gguf
+*.ggml
+
+# Các thư mục thường dùng để lưu model cục bộ
+models/
+weights/
+checkpoints/
+
+# Hugging Face cache (Nếu có tải model từ HF)
+.huggingface/
+huggingface_cache/
+.cache/huggingface/
+
+# Datasets và dữ liệu thô
+data/
+datasets/
+*.csv
+*.jsonl
+*.parquet
+*.tsv
+
+# Training Logs & Visualization
+logs/
+runs/
+.tensorboard/
+wandb/
+
+
+# ==========================================
+# 4. System & IDE Specific Files
+# ==========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# IDEs (VS Code, JetBrains, v.v.)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+*~
